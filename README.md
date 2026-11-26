@@ -1,16 +1,29 @@
-# eventlyapp
+# Evently
 
-A new Flutter project.
+A Flutter event planner app with Firebase.
 
-## Getting Started
+## Features
+- Onboarding, register and login (Firebase Auth), Google sign-in
+- Add, edit and delete events (stored in Cloud Firestore)
+- Events by category (e.g. meeting, birthday, sport)
+- Tabs: Home, Map, Favorite, Profile
+- Light / dark theme and English / Arabic language, from the profile tab
 
-This project is a starting point for a Flutter application.
+## Tech stack
+Flutter, Dart, Provider, Firebase (Auth, Cloud Firestore), google_sign_in, intl, shared_preferences, introduction_screen
 
-A few resources to get you started if this is your first Flutter project:
+## Known limits
+- The Map tab is currently a static image.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Run
+Requires your own Firebase project (firebase_options.dart is the one in the repo).
+```bash
+flutter pub get
+flutter run
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Screenshots
+<!-- Add real screenshots here -->
+
+## Author
+Moamen Abdallah, https://github.com/Moamen0
